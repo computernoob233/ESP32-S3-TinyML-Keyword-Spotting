@@ -1,0 +1,14 @@
+{
+  "source": "Google Speech Commands, Pete Warden, CC BY 4.0; see README.md",
+  "files": [
+    "mini_speech_commands/yes/012c8314_nohash_0.wav",
+    "mini_speech_commands/no/012c8314_nohash_0.wav",
+    "mini_speech_commands/go/023a61ad_nohash_1.wav",
+    "mini_speech_commands/stop/012c8314_nohash_0.wav",
+    "mini_speech_commands/up/023a61ad_nohash_1.wav",
+    "mini_speech_commands/down/030ec18b_nohash_0.wav",
+    "mini_speech_commands/left/012c8314_nohash_0.wav",
+    "mini_speech_commands/right/012c8314_nohash_1.wav"
+  ],
+  "encoding": "mono 16 kHz, padded to 1 s and converted to signed PCM8"
+}

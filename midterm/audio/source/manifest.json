@@ -1,0 +1,170 @@
+[
+  {
+    "file": "yes_rate-2.wav",
+    "word": "yes",
+    "rate": -2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "yes_rate0.wav",
+    "word": "yes",
+    "rate": 0,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "yes_rate2.wav",
+    "word": "yes",
+    "rate": 2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "no_rate-2.wav",
+    "word": "no",
+    "rate": -2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "no_rate0.wav",
+    "word": "no",
+    "rate": 0,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "no_rate2.wav",
+    "word": "no",
+    "rate": 2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "go_rate-2.wav",
+    "word": "go",
+    "rate": -2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "go_rate0.wav",
+    "word": "go",
+    "rate": 0,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "go_rate2.wav",
+    "word": "go",
+    "rate": 2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "stop_rate-2.wav",
+    "word": "stop",
+    "rate": -2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "stop_rate0.wav",
+    "word": "stop",
+    "rate": 0,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "stop_rate2.wav",
+    "word": "stop",
+    "rate": 2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "up_rate-2.wav",
+    "word": "up",
+    "rate": -2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "up_rate0.wav",
+    "word": "up",
+    "rate": 0,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "up_rate2.wav",
+    "word": "up",
+    "rate": 2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "down_rate-2.wav",
+    "word": "down",
+    "rate": -2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "down_rate0.wav",
+    "word": "down",
+    "rate": 0,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "down_rate2.wav",
+    "word": "down",
+    "rate": 2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "left_rate-2.wav",
+    "word": "left",
+    "rate": -2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "left_rate0.wav",
+    "word": "left",
+    "rate": 0,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "left_rate2.wav",
+    "word": "left",
+    "rate": 2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "right_rate-2.wav",
+    "word": "right",
+    "rate": -2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "right_rate0.wav",
+    "word": "right",
+    "rate": 0,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  },
+  {
+    "file": "right_rate2.wav",
+    "word": "right",
+    "rate": 2,
+    "source": "Windows Microsoft Zira Desktop text-to-speech",
+    "synthetic": true
+  }
+]

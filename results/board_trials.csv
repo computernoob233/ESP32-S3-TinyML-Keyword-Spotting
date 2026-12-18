@@ -1,0 +1,9 @@
+﻿trial,prompt,first_new_word,result,cue_to_first_state_s,first_confidence_pct,all_new_words,peak_block_dbfs_first2s,peak_relative_baseline_db,held_at_cue
+1,yes,yes,correct,0.9,100,yes|stop,-17.53,33.11,
+2,no,no,correct,0.9,96,no,-13.62,37.02,stop
+3,go,go,correct,0.8,99,go,-17.12,33.51,
+4,stop,stop,correct,0.8,86,stop,-14.42,36.22,
+5,up,up,correct,0.8,100,up,-15.84,34.8,
+6,down,down,correct,0.9,100,down,-15.99,34.65,
+7,left,left,correct,1.0,100,left,-19.55,31.09,
+8,right,right,correct,0.8,94,right,-14.66,35.98,

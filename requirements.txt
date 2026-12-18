@@ -1,0 +1,7 @@
+# Python 3.9–3.11. Recording and live monitoring also need Tk (tkinter).
+numpy==1.26.4
+scipy==1.12.0
+matplotlib==3.8.4
+scikit-learn==1.3.0
+threadpoolctl==2.2.0
+pyserial==3.5

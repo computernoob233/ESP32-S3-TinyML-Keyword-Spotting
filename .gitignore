@@ -1,0 +1,18 @@
+# Local data and experiment outputs
+/data/
+/rerun/
+/midterm/rerun/
+/pc_audio/recordings/
+__pycache__/
+*.pyc
+*.dll
+*.so
+*.dylib
+.venv/
+.vscode/
+
+# ESP-IDF build products
+/g15_firmware/build/
+/g15_firmware/managed_components/
+/g15_firmware/dependencies.lock
+/g15_firmware/sdkconfig.old
